@@ -21,7 +21,12 @@
 include:
   - board: nice_nano_v2
     shield: cradio_left
+    snippet: nrf52840-nosd
   - board: nice_nano_v2
     shield: cradio_right
+    snippet: nrf52840-nosd
+  # settings reset pentru nice!nano v2 (dupa trecerea pe nosd, storage-ul
+  # se muta la alta adresa: flash-uieste asta inainte de re-pairing)
   - board: nice_nano_v2
     shield: settings_reset
+    snippet: nrf52840-nosd
